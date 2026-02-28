@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel - Suzuki Mobil Garut</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-brand">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
+          <circle cx="18" cy="18" r="18" fill="#e8b84b"/>
+          <text x="18" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a1a2e" font-family="Arial">S</text>
+        </svg>
+        <div>
+          <span class="brand-name">Admin Panel</span>
+          <span class="brand-sub">Suzuki Mobil Garut</span>
+        </div>
+      </div>
+      <button class="sidebar-close" id="sidebarClose"><i class="fas fa-times"></i></button>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active" data-section="dashboard">
+        <i class="fas fa-chart-pie"></i> Dashboard
+      </a>
+      <a href="#" class="nav-item" data-section="banners">
+        <i class="fas fa-images"></i> Banner / Slider
+      </a>
+      <a href="#" class="nav-item" data-section="promos">
+        <i class="fas fa-tags"></i> Promo & Harga
+      </a>
+      <a href="#" class="nav-item" data-section="cars">
+        <i class="fas fa-car"></i> Kendaraan
+      </a>
+      <a href="#" class="nav-item" data-section="settings">
+        <i class="fas fa-cog"></i> Pengaturan
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <a href="/" class="nav-item" target="_blank">
+        <i class="fas fa-external-link-alt"></i> Lihat Website
+      </a>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <div class="main-wrapper">
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="topbar-title" id="topbarTitle">Dashboard</div>
+      <div class="topbar-actions">
+        <a href="/" target="_blank" class="btn btn-sm btn-outline">
+          <i class="fas fa-eye"></i> Preview
+        </a>
+      </div>
+    </header>
+
+    <!-- CONTENT -->
+    <main class="content" id="mainContent">
+      <!-- Loaded dynamically -->
+    </main>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="adminModal">
+    <div class="modal" id="adminModalBox">
+      <div class="modal-header">
+        <h3 id="modalTitle">Form</h3>
+        <button class="modal-close" id="adminModalClose"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="modal-body" id="adminModalBody">
+        <!-- Form content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

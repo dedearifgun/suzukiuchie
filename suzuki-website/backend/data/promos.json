@@ -1,0 +1,35 @@
+[
+  {
+    "id": "0628354a-bcaf-43d9-950c-d5a82b3b773e",
+    "title": "Promo Lebaran 2024",
+    "description": "Dapatkan diskon DP hingga Rp 15.000.000 untuk semua tipe Suzuki",
+    "discount": "DP Ringan",
+    "validUntil": "2024-12-31",
+    "badge": "HOT",
+    "badgeColor": "#e74c3c",
+    "active": true,
+    "createdAt": "2026-02-28T04:41:07.492Z"
+  },
+  {
+    "id": "cdb6cbef-1d6a-400c-9090-99bdaa9cdbf7",
+    "title": "Cicilan 0% 12 Bulan",
+    "description": "Nikmati cicilan 0% selama 12 bulan untuk pembelian Suzuki Ertiga",
+    "discount": "0% Bunga",
+    "validUntil": "2024-12-31",
+    "badge": "NEW",
+    "badgeColor": "#27ae60",
+    "active": true,
+    "createdAt": "2026-02-28T04:41:07.492Z"
+  },
+  {
+    "id": "1b4e2137-8ad9-41ec-96b4-fdec1b29ab7e",
+    "title": "Free Aksesoris",
+    "description": "Gratis aksesoris senilai Rp 5.000.000 untuk setiap pembelian unit baru",
+    "discount": "Free Gift",
+    "validUntil": "2024-12-31",
+    "badge": "PROMO",
+    "badgeColor": "#8e44ad",
+    "active": true,
+    "createdAt": "2026-02-28T04:41:07.492Z"
+  }
+]

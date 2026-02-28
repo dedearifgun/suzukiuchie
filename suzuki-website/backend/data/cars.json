@@ -1,0 +1,122 @@
+[
+  {
+    "id": "36e5663d-4482-458b-933b-9859e887cfbf",
+    "name": "Suzuki Ertiga",
+    "type": "MPV",
+    "price": "Rp 265.000.000",
+    "priceNumber": 265000000,
+    "description": "MPV keluarga dengan teknologi hybrid terdepan",
+    "features": [
+      "7 Penumpang",
+      "Hybrid Engine",
+      "Auto AC",
+      "Touchscreen Audio"
+    ],
+    "image": "",
+    "badge": "TERLARIS",
+    "badgeColor": "#e74c3c",
+    "active": true,
+    "order": 1,
+    "createdAt": "2026-02-28T04:41:07.492Z"
+  },
+  {
+    "id": "c03980e7-9740-4662-b06e-f6e628adb1d2",
+    "name": "Suzuki Baleno",
+    "type": "Hatchback",
+    "price": "Rp 245.000.000",
+    "priceNumber": 245000000,
+    "description": "Hatchback sporty dengan desain modern dan fitur lengkap",
+    "features": [
+      "5 Penumpang",
+      "1.5L Engine",
+      "Cruise Control",
+      "Apple CarPlay"
+    ],
+    "image": "",
+    "badge": "NEW",
+    "badgeColor": "#27ae60",
+    "active": true,
+    "order": 2,
+    "createdAt": "2026-02-28T04:41:07.492Z"
+  },
+  {
+    "id": "0614f2be-b8e9-42e0-a709-2c9fa6806f8d",
+    "name": "Suzuki XL7",
+    "type": "SUV",
+    "price": "Rp 295.000.000",
+    "priceNumber": 295000000,
+    "description": "SUV tangguh dengan kapasitas 7 penumpang dan ground clearance tinggi",
+    "features": [
+      "7 Penumpang",
+      "4WD Option",
+      "Panoramic Roof",
+      "360 Camera"
+    ],
+    "image": "",
+    "badge": "POPULER",
+    "badgeColor": "#e8b84b",
+    "active": true,
+    "order": 3,
+    "createdAt": "2026-02-28T04:41:07.492Z"
+  },
+  {
+    "id": "7397401e-d51e-4e74-af0c-fde4776d0322",
+    "name": "Suzuki Ignis",
+    "type": "City Car",
+    "price": "Rp 195.000.000",
+    "priceNumber": 195000000,
+    "description": "City car kompak dengan gaya unik dan lincah di perkotaan",
+    "features": [
+      "5 Penumpang",
+      "1.2L Engine",
+      "Compact Design",
+      "Fuel Efficient"
+    ],
+    "image": "",
+    "badge": "",
+    "badgeColor": "",
+    "active": true,
+    "order": 4,
+    "createdAt": "2026-02-28T04:41:07.492Z"
+  },
+  {
+    "id": "9b198558-6822-44bd-acbd-ee05d6a567fd",
+    "name": "Suzuki Jimny",
+    "type": "Off-Road",
+    "price": "Rp 385.000.000",
+    "priceNumber": 385000000,
+    "description": "Legenda off-road yang kini hadir dengan desain retro modern",
+    "features": [
+      "4 Penumpang",
+      "4WD",
+      "Ladder Frame",
+      "Off-Road Ready"
+    ],
+    "image": "",
+    "badge": "EKSKLUSIF",
+    "badgeColor": "#2c3e50",
+    "active": true,
+    "order": 5,
+    "createdAt": "2026-02-28T04:41:07.492Z"
+  },
+  {
+    "id": "a90b34f3-812a-4994-a01d-a51a9983b5e9",
+    "name": "Suzuki S-Presso",
+    "type": "City Car",
+    "price": "Rp 165.000.000",
+    "priceNumber": 165000000,
+    "description": "Mini SUV dengan tampilan gagah dan harga terjangkau",
+    "features": [
+      "5 Penumpang",
+      "1.0L Engine",
+      "High Seating",
+      "Fuel Efficient"
+    ],
+    "image": "",
+    "badge": "HEMAT",
+    "badgeColor": "#16a085",
+    "active": true,
+    "order": 6,
+    "createdAt": "2026-02-28T04:41:07.492Z"
+  }
+]

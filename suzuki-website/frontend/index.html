@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suzuki Mobil Garut - Dealer Resmi Suzuki</title>
+  <meta name="description" content="Dealer resmi Suzuki terpercaya di Garut. Temukan mobil impian Anda dengan harga terbaik dan layanan prima." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-brand">
+        <div class="brand-logo">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+            <circle cx="18" cy="18" r="18" fill="#e8b84b"/>
+            <text x="18" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a1a2e" font-family="Arial">S</text>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Suzuki</span>
+          <span class="brand-sub">Mobil Garut</span>
+        </div>
+      </div>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Beranda</a>
+        <a href="#cars" class="nav-link">Mobil</a>
+        <a href="#promos" class="nav-link">Promo</a>
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#contact" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO BANNER SLIDER ===== -->
+  <section class="hero" id="home">
+    <div class="hero-slider" id="heroSlider">
+      <!-- Banners loaded dynamically -->
+      <div class="hero-loading">
+        <div class="spinner"></div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-btn prev" id="sliderPrev" aria-label="Previous">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <div class="slider-dots" id="sliderDots"></div>
+      <button class="slider-btn next" id="sliderNext" aria-label="Next">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Unit Terjual</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="15">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Tahun Pengalaman</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Kepuasan Pelanggan</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="24">0</span><span class="stat-suffix">/7</span>
+          <span class="stat-label">Layanan Pelanggan</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROMO TICKER ===== -->
+  <div class="promo-ticker" id="promoTicker">
+    <div class="ticker-label"><i class="fas fa-tag"></i> PROMO</div>
+    <div class="ticker-wrapper">
+      <div class="ticker-content" id="tickerContent">
+        <!-- Loaded dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CARS SECTION ===== -->
+  <section class="section cars-section" id="cars">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Lineup Terbaru</span>
+        <h2 class="section-title">Pilih Mobil Impian Anda</h2>
+        <p class="section-desc">Temukan kendaraan Suzuki yang sempurna untuk kebutuhan Anda</p>
+      </div>
+
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="MPV">MPV</button>
+        <button class="filter-btn" data-filter="SUV">SUV</button>
+        <button class="filter-btn" data-filter="Hatchback">Hatchback</button>
+        <button class="filter-btn" data-filter="City Car">City Car</button>
+        <button class="filter-btn" data-filter="Off-Road">Off-Road</button>
+      </div>
+
+      <div class="cars-grid" id="carsGrid">
+        <!-- Loaded dynamically -->
+        <div class="loading-placeholder">
+          <div class="spinner"></div>
+          <p>Memuat data kendaraan...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROMOS SECTION ===== -->
+  <section class="section promos-section" id="promos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Penawaran Terbatas</span>
+        <h2 class="section-title">Promo & Penawaran Spesial</h2>
+        <p class="section-desc">Jangan lewatkan penawaran eksklusif kami yang terbatas</p>
+      </div>
+
+      <div class="promos-grid" id="promosGrid">
+        <!-- Loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US SECTION ===== -->
+  <section class="section why-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Keunggulan Kami</span>
+        <h2 class="section-title">Mengapa Memilih Kami?</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-certificate"></i></div>
+          <h3>Dealer Resmi</h3>
+          <p>Kami adalah dealer resmi Suzuki yang telah berpengalaman lebih dari 15 tahun melayani pelanggan di Garut</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-tags"></i></div>
+          <h3>Harga Terbaik</h3>
+          <p>Dapatkan harga terbaik dengan berbagai pilihan cicilan dan promo menarik yang kami tawarkan</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-tools"></i></div>
+          <h3>Servis Berkualitas</h3>
+          <p>Bengkel resmi dengan teknisi bersertifikat Suzuki dan spare part original bergaransi</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-headset"></i></div>
+          <h3>Layanan Prima</h3>
+          <p>Tim kami siap membantu Anda 24/7 untuk memberikan pengalaman terbaik dalam memilih kendaraan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="section-tag">Tentang Kami</span>
+          <h2 class="section-title">Dealer Suzuki Terpercaya di Garut</h2>
+          <p>Suzuki Mobil Garut adalah dealer resmi Suzuki yang telah melayani masyarakat Garut dan sekitarnya sejak lebih dari 15 tahun. Kami berkomitmen untuk memberikan pelayanan terbaik dalam penjualan kendaraan baru, layanan purna jual, dan penyediaan spare part original.</p>
+          <p>Dengan tim profesional yang berpengalaman dan fasilitas modern, kami siap membantu Anda menemukan kendaraan Suzuki yang sesuai dengan kebutuhan dan anggaran Anda.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Dealer Resmi Suzuki Indonesia</span>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Bengkel Resmi Bersertifikat</span>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Spare Part Original Bergaransi</span>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Proses KPM Mudah & Cepat</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Hubungi Kami</a>
+        </div>
+        <div class="about-visual">
+          <div class="about-card-stack">
+            <div class="about-card card-1">
+              <i class="fas fa-car"></i>
+              <span>500+ Unit Terjual</span>
+            </div>
+            <div class="about-card card-2">
+              <i class="fas fa-star"></i>
+              <span>Rating 4.9/5</span>
+            </div>
+            <div class="about-card card-3">
+              <i class="fas fa-users"></i>
+              <span>1000+ Pelanggan Puas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hubungi Kami</span>
+        <h2 class="section-title">Konsultasi Gratis Sekarang</h2>
+        <p class="section-desc">Tim kami siap membantu Anda menemukan kendaraan yang tepat</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item" id="contactAddress">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Alamat</h4>
+              <p>Memuat...</p>
+            </div>
+          </div>
+          <div class="contact-item" id="contactPhone">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Telepon</h4>
+              <p>Memuat...</p>
+            </div>
+          </div>
+          <div class="contact-item" id="contactEmail">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p>Memuat...</p>
+            </div>
+          </div>
+          <div class="contact-item" id="contactHours">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Jam Operasional</h4>
+              <p>Memuat...</p>
+            </div>
+          </div>
+
+          <div class="social-links" id="socialLinks">
+            <!-- Loaded dynamically -->
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contactForm">
+            <h3>Kirim Pesan</h3>
+            <div class="form-group">
+              <label>Nama Lengkap</label>
+              <input type="text" name="name" placeholder="Masukkan nama Anda" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Nomor HP</label>
+                <input type="tel" name="phone" placeholder="08xxxxxxxxxx" required />
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" name="email" placeholder="email@example.com" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Tertarik dengan</label>
+              <select name="interest">
+                <option value="">Pilih kendaraan...</option>
+                <option>Suzuki Ertiga</option>
+                <option>Suzuki Baleno</option>
+                <option>Suzuki XL7</option>
+                <option>Suzuki Ignis</option>
+                <option>Suzuki Jimny</option>
+                <option>Suzuki S-Presso</option>
+                <option>Lainnya</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Pesan</label>
+              <textarea name="message" rows="4" placeholder="Tuliskan pertanyaan atau kebutuhan Anda..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fab fa-whatsapp"></i> Kirim via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-brand">
+            <div class="brand-logo">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <circle cx="18" cy="18" r="18" fill="#e8b84b"/>
+                <text x="18" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a1a2e" font-family="Arial">S</text>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name">Suzuki</span>
+              <span class="brand-sub">Mobil Garut</span>
+            </div>
+          </div>
+          <p>Dealer resmi Suzuki terpercaya di Garut. Melayani dengan sepenuh hati untuk kepuasan pelanggan.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#cars">Mobil</a></li>
+            <li><a href="#promos">Promo</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="#">Penjualan Mobil Baru</a></li>
+            <li><a href="#">Servis & Perawatan</a></li>
+            <li><a href="#">Spare Part Original</a></li>
+            <li><a href="#">Test Drive</a></li>
+            <li><a href="#">Kredit Kendaraan</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact" id="footerContact">
+          <h4>Kontak</h4>
+          <!-- Loaded dynamically -->
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Suzuki Mobil Garut. All rights reserved.</p>
+        <a href="/admin/" class="admin-link">Admin Panel</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING WA BUTTON ===== -->
+  <a href="#" class="wa-float" id="waFloat" target="_blank" rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat WhatsApp</span>
+  </a>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== CAR MODAL ===== -->
+  <div class="modal-overlay" id="carModal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

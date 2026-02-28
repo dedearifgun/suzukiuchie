@@ -1,0 +1,47 @@
+[
+  {
+    "id": "094abc2f-19e3-4986-b9fb-807abbd13a88",
+    "title": "Suzuki Ertiga Hybrid",
+    "subtitle": "Efisiensi Terbaik untuk Keluarga Anda",
+    "description": "Dapatkan penawaran spesial dengan cicilan mulai dari Rp 3.500.000/bulan",
+    "buttonText": "Lihat Penawaran",
+    "buttonLink": "#cars",
+    "bgColor": "#1a1a2e",
+    "textColor": "#ffffff",
+    "accentColor": "#e8b84b",
+    "image": "",
+    "active": true,
+    "order": 1,
+    "createdAt": "2026-02-28T04:41:07.492Z"
+  },
+  {
+    "id": "8afb7475-311a-4046-9ab5-9ae1e0aa2f42",
+    "title": "Suzuki Baleno",
+    "subtitle": "Sporty & Stylish",
+    "description": "Tampil percaya diri dengan desain modern. Harga mulai Rp 245.000.000",
+    "buttonText": "Test Drive Sekarang",
+    "buttonLink": "#contact",
+    "bgColor": "#16213e",
+    "textColor": "#ffffff",
+    "accentColor": "#e8b84b",
+    "image": "",
+    "active": true,
+    "order": 2,
+    "createdAt": "2026-02-28T04:41:07.492Z"
+  },
+  {
+    "id": "fe08fd93-beb7-4db5-920c-c0189cadcf50",
+    "title": "Promo Akhir Tahun",
+    "subtitle": "Diskon Hingga 30 Juta",
+    "description": "Jangan lewatkan promo terbatas! Berlaku hingga akhir bulan ini",
+    "buttonText": "Klaim Promo",
+    "buttonLink": "#promos",
+    "bgColor": "#0f3460",
+    "textColor": "#ffffff",
+    "accentColor": "#e8b84b",
+    "image": "",
+    "active": true,
+    "order": 3,
+    "createdAt": "2026-02-28T04:41:07.492Z"
+  }
+]
